@@ -92,10 +92,13 @@ corresponding manual step succeeds:
 
 Screenshots `01_project_structure.png`, `02_local_api.png`, and
 `08_python_api_test.png` have been captured from the actual local project and application.
-The remaining screenshots require manual GitHub and Render account actions.
+Screenshot `03_github_repository.png` shows the uploaded project in GitHub.
+Screenshot `04_render_configuration.png` shows the native Python, build, start, and Free
+instance configuration. Render requires card verification before it can start the Free
+deployment, so live screenshots and live API results remain pending the user's card action.
 
 ## Final deployment URLs
 
-- GitHub repository: pending
+- GitHub repository: https://github.com/danial-zahid/fastapi-ml-deployment
 - Render live service: pending
 - Render Swagger documentation: pending

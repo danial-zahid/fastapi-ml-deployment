@@ -99,7 +99,7 @@ Use native Python deployment, not Docker:
 Deploy by connecting the GitHub repository containing this project, selecting it in
 Render, and entering the settings above.
 
-Live deployment URL: `https://<your-render-service>.onrender.com`
+Live deployment URL: Pending Render deployment
 
 ## GitHub setup
 
