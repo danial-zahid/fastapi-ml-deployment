@@ -63,14 +63,18 @@ git remote set-url origin https://github.com/<username>/<repository>.git
 
 ## API testing results
 
-Actual local testing must be recorded only after starting the application. Live testing
-must be recorded only after Render reports the service as Live.
+Local testing was performed with Uvicorn on `http://127.0.0.1:8000`.
 
 - Local Swagger URL: `http://127.0.0.1:8000/docs`
+- `/docs` HTTP status: `200`
+- Prediction endpoint: `POST /predict`
+- Local request: `{"feature_1": 5.1, "feature_2": 3.5}`
+- Local Python test status: `200`
+- Local prediction: `8.6`
 - Live Swagger URL: pending manual Render deployment
 - Live `/predict` URL: pending manual Render deployment
-- HTTP status: pending live verification
-- Prediction: pending live verification
+- Live HTTP status: pending live verification
+- Live prediction: pending live verification
 
 ## Screenshot references
 
@@ -85,6 +89,10 @@ corresponding manual step succeeds:
 6. `06_live_swagger.png`
 7. `07_successful_prediction.png`
 8. `08_python_api_test.png`
+
+Screenshots `01_project_structure.png`, `02_local_api.png`, and
+`08_python_api_test.png` have been captured from the actual local project and application.
+The remaining screenshots require manual GitHub and Render account actions.
 
 ## Final deployment URLs
 

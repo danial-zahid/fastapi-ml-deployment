@@ -100,3 +100,16 @@ Deploy by connecting the GitHub repository containing this project, selecting it
 Render, and entering the settings above.
 
 Live deployment URL: `https://<your-render-service>.onrender.com`
+
+## GitHub setup
+
+The project has been initialized as a Git repository and contains an initial commit.
+After creating a GitHub repository, set the remote and push:
+
+```powershell
+git remote add origin https://github.com/<username>/<repository>.git
+git branch -M main
+git push -u origin main
+```
+
+Do not replace `<username>/<repository>.git` until the actual repository URL is available.
