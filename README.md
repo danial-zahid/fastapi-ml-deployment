@@ -1,7 +1,8 @@
 # FastAPI Machine Learning Deployment
 
-This project serves a scikit-learn linear regression model through FastAPI. The application
-is prepared for native Python deployment on Render.
+This project integrates the existing scikit-learn linear regression API with Render's
+official [FastAPI example](https://github.com/render-examples/fastapi) deployment pattern.
+The model and prediction endpoint are retained, and Render uses native Python deployment.
 
 ## Technologies
 
@@ -20,6 +21,7 @@ main.py
 model.joblib
 train_model.py
 requirements.txt
+render.yaml
 test_api.py
 .gitignore
 README.md
@@ -96,20 +98,14 @@ Use native Python deployment, not Docker:
 - Start command: `uvicorn main:app --host 0.0.0.0 --port $PORT`
 - Instance type: Free, if available
 
-Deploy by connecting the GitHub repository containing this project, selecting it in
-Render, and entering the settings above.
+Render configuration is also recorded in `render.yaml`. Create a Render Web Service
+from the GitHub repository below, or create a Blueprint from this repository and use
+that manifest.
 
 Live deployment URL: Pending Render deployment
 
-## GitHub setup
+## GitHub repository
 
-The project has been initialized as a Git repository and contains an initial commit.
-After creating a GitHub repository, set the remote and push:
-
-```powershell
-git remote add origin https://github.com/<username>/<repository>.git
-git branch -M main
-git push -u origin main
-```
-
-Do not replace `<username>/<repository>.git` until the actual repository URL is available.
+The deployment project is pushed to
+[danial-zahid/fastapi-ml-deployment](https://github.com/danial-zahid/fastapi-ml-deployment).
+The original repository was not modified.

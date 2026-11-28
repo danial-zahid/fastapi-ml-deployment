@@ -33,26 +33,12 @@ The existing linear model was trained with coefficients `[1, 1]`, so this exampl
 
 ## GitHub integration
 
-The project must be committed and pushed to a repository. The exact repository URL cannot be
-invented and must be provided by the student after creating the repository.
+The original repository was kept unchanged. The integrated deployment project is
+published at https://github.com/danial-zahid/fastapi-ml-deployment.
 
-Git commands:
-
-```powershell
-cd "<project-folder>"
-git init
-git add .
-git commit -m "Prepare FastAPI ML app for Render deployment"
-git branch -M main
-git remote add origin https://github.com/<username>/<repository>.git
-git push -u origin main
-```
-
-If the remote already exists, replace `git remote add origin ...` with:
-
-```powershell
-git remote set-url origin https://github.com/<username>/<repository>.git
-```
+The application retains its model and endpoint while following the native Python
+deployment configuration from Render's official FastAPI example:
+https://github.com/render-examples/fastapi. The Render configuration is in `render.yaml`.
 
 ## Render configuration
 
@@ -71,6 +57,7 @@ Local testing was performed with Uvicorn on `http://127.0.0.1:8000`.
 - Local request: `{"feature_1": 5.1, "feature_2": 3.5}`
 - Local Python test status: `200`
 - Local prediction: `8.6`
+- Render Blueprint YAML parses and defines a native Python Free web service.
 - Live Swagger URL: pending manual Render deployment
 - Live `/predict` URL: pending manual Render deployment
 - Live HTTP status: pending live verification
